@@ -46,6 +46,17 @@ There is no ceiling. The library grows by category, and it grows in pairs with i
 - **Volumes 2–11 — the founding scale** (Q-051 to Q-5000): 4,984 unique questions stand on the shelves. Sixteen near-duplicates were cut in the founding dedup — the library keeps only questions that are genuinely different from each other, and an honest count beats a padded one.
 - **A living library** — new questions arrive as the world invents them; the numbering never resets
 
+## Add your question
+
+**This library is missing the question only you would ask — and there's a spot for it.**
+
+If you've searched the INDEX and your question isn't here, submit it:
+
+- **Open the "Add a Question" form** — an issue template in this repo; it takes a minute.
+- **Or send a Pull Request** adding your question to the [SUBMISSIONS](SUBMISSIONS.md) ledger.
+
+The full how-to and the rules are in [CONTRIBUTING](CONTRIBUTING.md). One question per submission, universe caliber, no duplicates — near-repeats get cut, same as the founding 4,984. Accepted questions receive an official Q-ID in the next wave, and you're credited in the ledger by name or handle if you want — or you stay anonymous. Your choice.
+
 ## The Goal
 
 Shane set the goal in plain words: **"The goal's a million. Then after that a billion. And a trillion."**
