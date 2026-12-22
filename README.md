@@ -1,5 +1,7 @@
 # Questions of the Universe
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25544504.svg)](https://doi.org/10.5281/zenodo.25544504)
+
 ## What this is
 
 A library of the big questions — the ones people are actually trying to figure out, about the universe, the mind, the body, the machines, the planet, each other, and themselves.
