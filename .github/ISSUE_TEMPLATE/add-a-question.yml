@@ -1,0 +1,60 @@
+name: Add a Question
+description: Submit a question that isn't in the library yet
+title: "[Question] "
+labels: ["question-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Add your question to the library
+
+        One question per submission. Before you send it, search the [INDEX](https://github.com/throatcuttyan/questions-of-the-universe/blob/main/INDEX.md) — if your question (or a near-twin) is already on a shelf, it will be marked Duplicate and cut. That standard is what keeps the shelves honest: 16 near-repeats were cut from the founding set rather than padded in.
+
+        Universe caliber only: a real question worth taking to an AI and having a conversation about. No trivia, no quiz questions, no one-word answers.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: The question itself, in your own words. Questions only — no answers, no commentary.
+      placeholder: "e.g. Why does time feel faster as we get older?"
+    validations:
+      required: true
+  - type: dropdown
+    id: shelf
+    attributes:
+      label: Shelf
+      description: Pick the closest of the 15 shelves. If none fits, choose the last option — a question that needs a new shelf is welcome.
+      options:
+        - The Universe & Our Place In It
+        - Mind & Consciousness
+        - Life, Body & Longevity
+        - Machines & AI
+        - Earth, Ocean & Climate
+        - Society, Trust & Power
+        - Knowledge, Truth & History
+        - The Inner Life
+        - Art & Music
+        - Dreams & Sleep
+        - Raising Kids & Growing Up
+        - Food & Flavor
+        - Games & Play
+        - Everyday Mysteries
+        - Questions Nobody Knows How to Ask Yet
+        - Not sure / new shelf
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name or handle for credit (optional)
+      description: If your question is accepted, it is credited in the SUBMISSIONS ledger under this name. Leave blank to stay anonymous.
+      placeholder: "Leave blank for Anonymous"
+    validations:
+      required: false
+  - type: checkboxes
+    id: index_check
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the INDEX and this question is not already in the library
+          required: true
