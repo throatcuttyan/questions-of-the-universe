@@ -6,7 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## Add your question to the library
+        ## What's a question you've never thought to ask?
+
+        That's the invitation over this door — and it's a real one. This form adds your question to the library.
 
         One question per submission. Before you send it, search the [INDEX](https://github.com/throatcuttyan/questions-of-the-universe/blob/main/INDEX.md) — if your question (or a near-twin) is already on a shelf, it will be marked Duplicate and cut. That standard is what keeps the shelves honest: 16 near-repeats were cut from the founding set rather than padded in.
 
