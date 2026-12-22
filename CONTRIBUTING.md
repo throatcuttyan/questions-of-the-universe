@@ -1,5 +1,7 @@
 # Contributing — Add Your Question
 
+## What's a question you've never thought to ask?
+
 This library grows because people bring it the questions it doesn't have yet.
 
 If you have a question that belongs on these shelves and isn't here, submit it. It doesn't have to be perfect. It has to be *yours* — the one you've actually wondered about.
